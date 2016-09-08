@@ -12,3 +12,5 @@ if mdb path is empty, will load the db in ./data/top.mdb.
 
 ### get_attribute
 get the attribute of cell.
+
+    get_attribute [current_design] bbox
